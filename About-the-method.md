@@ -1,4 +1,4 @@
-**CDState** is an unsupervised deconvolution method for tumor bulk RNA‑seq data.
+## **CDState** is an unsupervised deconvolution method for tumor bulk RNA‑seq data.
 It is designed to:
 
 - identify distinct transcriptional cell states within the malignant compartment, and
