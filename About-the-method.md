@@ -83,7 +83,7 @@ Choosing the best number of sources is part of the analysis. CDState supports ru
 - how many malignant are identified
 - compare correlation between true and inferred purity across all K.
 
-We recommend to choose solution based on median number of malignant states identified for a given K and the best correlation across runs that identified this median number of states. 
+We recommend to choose solution based on most common number of malignant states identified for a given K and the best correlation across runs that identified this number of states. 
 
 For practical examples please see `notebooks`. 
 
